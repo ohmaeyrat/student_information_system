@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student GPA Calculator</h1>
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Student Name">
+
+            <input type="text" id="department" placeholder="Department">
+
+            <input type="number" id="year" placeholder="Academic Year">
+
+            <input type="number" id="semester" placeholder="Semester">
+        </div>
+
+        <h2>Course Information</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Course Name</th>
+                    <th>Credit Hours</th>
+                    <th>Mark (0-100)</th>
+                </tr>
+            </thead>
+
+            <tbody id="courseList">
+                <tr>
+                    <td><input type="text" class="course"></td>
+                    <td><input type="number" class="credit"></td>
+                    <td><input type="number" class="mark"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <button onclick="addCourse()">Add Course</button>
+
+        <button onclick="calculateGPA()">Calculate GPA</button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
